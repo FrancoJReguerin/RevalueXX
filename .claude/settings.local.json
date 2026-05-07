@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -sL \"https://cafecomercialmadrid.com\" -A \"Mozilla/5.0 \\(Macintosh; Intel Mac OS X 10_15_7\\)\" -o /tmp/cafecomercial.html)",
+      "Read(//tmp/**)",
+      "Read(//private/tmp/**)",
+      "PowerShell(Start-Process \"c:\\\\Users\\\\zalsix\\\\Desktop\\\\10 SKILLS CLAUDE\\\\10 SKILLS ADRI Y JUANPE\\\\10 SKILLS ADRI Y JUANPE\\\\kit-web-scrolling\\\\web-revaluex-tech.html\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"c:\\\\Users\\\\zalsix\\\\Desktop\\\\10 SKILLS CLAUDE\\\\10 SKILLS ADRI Y JUANPE\\\\10 SKILLS ADRI Y JUANPE\\\\kit-web-scrolling\\\\assets\")",
+      "Bash(Out-Null)",
+      "Bash(Copy-Item \"C:\\\\Users\\\\zalsix\\\\Desktop\\\\logo\\\\WhatsApp_Image_2026-05-03_at_6.43.38_PM-removebg-preview.png\" \"c:\\\\Users\\\\zalsix\\\\Desktop\\\\10 SKILLS CLAUDE\\\\10 SKILLS ADRI Y JUANPE\\\\10 SKILLS ADRI Y JUANPE\\\\kit-web-scrolling\\\\assets\\\\logo.png\")",
+      "Bash(Copy-Item \"C:\\\\Users\\\\zalsix\\\\Desktop\\\\logo\\\\hf_20260504_034610_e8cf4af9-a9d0-4b31-99b6-025c69a40022.mp4\" \"c:\\\\Users\\\\zalsix\\\\Desktop\\\\10 SKILLS CLAUDE\\\\10 SKILLS ADRI Y JUANPE\\\\10 SKILLS ADRI Y JUANPE\\\\kit-web-scrolling\\\\assets\\\\logo-video.mp4\")"
+    ]
+  }
+}
